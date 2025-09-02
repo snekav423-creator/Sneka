@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Sneka • Portfolio</title>
+  <link rel="stylesheet" href="assets/styles.css" />
+  <meta name="description" content="Portfolio of Sneka" />
+</head>
+<body>
+  <header class="site-header">
+    <a class="logo" href="#home">Sneka</a>
+    <button class="menu-toggle" aria-expanded="false" aria-controls="nav">☰</button>
+    <nav id="nav" class="nav">
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main id="home">
+    <!-- HERO -->
+    <section class="hero" aria-label="Intro">
+      <div class="hero__text">
+        <h1>Hi, I’m <span class="accent">Sneka</span> 👋</h1>
+        <p class="subtitle">Aspiring developer with strong time management and a smooth, friendly vibe.</p>
+        <div class="cta">
+          <a class="btn primary" href="#projects">View Projects</a>
+          <a class="btn" href="#contact">Contact Me</a>
+        </div>
+      </div>
+      <div class="hero__media">
+        <!-- If you add images/profile.jpg it will show; otherwise the initials badge appears -->
+        <img src="images/profile.jpg" alt="" onerror="this.style.display='none';document.querySelector('.avatar').style.display='grid';" />
+        <div class="avatar" aria-hidden="true">SN</div>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="section">
+      <h2>About</h2>
+      <p>
+        I’m <strong>Sneka</strong>. I care about clear design, simple code, and finishing work on time.
+        I’m learning front-end basics and building small projects to grow my skills.
+      </p>
+      <ul class="facts">
+        <li>🕒 Strength: Time management</li>
+        <li>😊 Behaviour: Smooth & collaborative</li>
+        <li>📍 Based in India</li>
+      </ul>
+    </section>
+
+    <!-- SKILLS -->
+    <section id="skills" class="section section--alt">
+      <h2>Skills</h2>
+      <div class="chips" role="list">
+        <span role="listitem" class="chip">HTML</span>
+        <span role="listitem" class="chip">CSS</span>
+        <span role="listitem" class="chip">JavaScript</span>
+        <span role="listitem" class="chip">Time Management</span>
+        <span role="listitem" class="chip">Teamwork</span>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section id="projects" class="section">
+      <h2>Projects</h2>
+      <div class="grid">
+        <article class="card">
+          <h3>Project One</h3>
+          <p>A simple landing page with responsive layout and clean typography.</p>
+          <div class="card__actions">
+            <a class="btn small" href="#" aria-disabled="true">Live</a>
+            <a class="btn small" href="#" aria-disabled="true">Code</a>
+          </div>
+        </article>
+        <article class="card">
+          <h3>Project Two</h3>
+          <p>Interactive to-do list using vanilla JS and localStorage.</p>
+          <div class="card__actions">
+            <a class="btn small" href="#" aria-disabled="true">Live</a>
+            <a class="btn small" href="#" aria-disabled="true">Code</a>
+          </div>
+        </article>
+        <article class="card">
+          <h3>Project Three</h3>
+          <p>Portfolio template (this site) with separate HTML, CSS & JS.</p>
+          <div class="card__actions">
+            <a class="btn small" href="#" aria-disabled="true">Live</a>
+            <a class="btn small" href="#" aria-disabled="true">Code</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="section section--alt">
+      <h2>Contact</h2>
+      <form class="contact-form" novalidate>
+        <label>
+          Name
+          <input type="text" name="name" placeholder="Your name" required />
+        </label>
+        <label>
+          Email
+          <input type="email" name="email" placeholder="you@example.com" required />
+        </label>
+        <label>
+          Message
+          <textarea name="message" rows="4" placeholder="Say hello…" required></textarea>
+        </label>
+        <button type="submit" class="btn primary">Send</button>
+        <p class="form-status" role="status" aria-live="polite"></p>
+      </form>
+      <div class="alt-contact">
+        <a href="mailto:hello@sneka.dev" class="link">Email</a>
+        <a href="tel:+910000000000" class="link">Call</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>© <span id="year"></span> Sneka. All rights reserved.</p>
+  </footer>
+
+  <script src="assets/script.js"></script>
+</body>
+</html>
